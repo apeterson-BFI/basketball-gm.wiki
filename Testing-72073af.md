@@ -16,4 +16,20 @@ Played 1 game:
 
 https://i.imgur.com/gKxXX2d.png
 
+My Team Leaders
 
+Megan Kenny: 443.0 pts
+Dolcie Black: 32.0 reb
+Megan Kenny: 30.0 ast
+
+My Team Stats
+
+Points: 1393.0 (18th)
+Allowed: 1675.0 (18th)
+Rebounds: 247.0 (15th)
+Assists: 82.0 (14th)
+
+League Leaders
+Juliet Green, DRA: 773.0 pts
+Megan Sharples, GRY: 236.0 reb
+Alexia Hutchinson, HOG: 41.0 ast
