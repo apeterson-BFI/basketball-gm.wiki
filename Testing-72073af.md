@@ -14,5 +14,6 @@ Ella WeaverPo	PF	22	1	53	54	$8.20M thru 2017	0	0.0	0.0	0.0	0.0	0.0
 
 Played 1 game:
 
-[Game Report](https://i.imgur.com/gKxXX2d.png)
+https://i.imgur.com/gKxXX2d.png
+
 
